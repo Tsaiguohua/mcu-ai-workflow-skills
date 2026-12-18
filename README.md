@@ -1,6 +1,6 @@
 # 嵌入式 AI Skills 复现包
 
-一套面向 **MCU、RTOS 和嵌入式 Linux** 的 Codex 技能。覆盖资料整理、工程理解、开发和验证。技能可在 Linux 或 Windows 开发机上使用；自动化命令取决于本机工具链和目标工程。
+一套面向 **MCU、RTOS 和嵌入式 Linux** 的 Codex/Antigravity/Claude Code 技能。覆盖资料整理、工程理解、开发和验证。技能可在 Linux 或 Windows 开发机上使用；自动化命令取决于本机工具链和目标工程。
 
 ## 包含的 Skill
 
